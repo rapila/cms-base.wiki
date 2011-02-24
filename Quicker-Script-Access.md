@@ -1,4 +1,4 @@
-Tired of having to type base/scripts/*.sh each time? Put the following in your .bash_profile:
+Tired of having to type base/scripts/*.sh each time you want to call a script? Put the following in your .bash_profile:
 
 ```bash
 function _rap() {
