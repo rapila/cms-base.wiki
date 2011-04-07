@@ -18,7 +18,9 @@ function _rap() {
 	fi
 }
 function rap() {
-	"./base/scripts/$1"
+	script_name=$1
+	shift
+	"./base/scripts/$script_name" $*
 }
 complete -F _rap rap
 ```
