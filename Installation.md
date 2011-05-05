@@ -1,0 +1,72 @@
+## Simple installation
+
+### Getting a copy
+
+Your best bet at installing rapila is to clone the cms-full repository:
+
+    git clone git://github.com/rapila/cms-full.git my-site
+    cd my-site
+    git submodule update --init --recursive
+
+Make sure `my-site` is somehow accessible on a PHP-enabled web server (a `.htaccess` file is included for Apache; you will need to configure the necessary rewrites yourself for other servers) for testing.
+
+If you use git to manage your projects, you may just remove the `origin` remote and use `my-site` as your new repo:
+
+    git remote rm origin
+
+If you’re not that into git, just remove the `.git` folders from `my-site` and all its submodules. Note, however, that this will make upgrading your `base` folder (the CMS itself) a bit harder.
+
+The base submodule of the cms-full distribution is not always updated to the latest base CMS. To do this, use:
+
+    cd base
+    git checkout master
+    cd ..
+
+Instead of the unstable `master` branch, you may also use the name of another branch or tag (like `1.0-dev` or `release-1.0`).
+
+### Configuring to your needs
+
+Note that the cms-full distribution comes with a sample site folder. Also, most configuration options are set to a sensible default. All settings are stored in YAML files inside the `config` directory in either the `base`, `site` or one of the plugin folders (for more information on the directory structure, see [[Directory Structure]]). To begin, create a new MySQL user and database (other RDBMS are supported in theory, but remain largely untested; for more information, see [[Other Databases]]). Then, configure your database settings:
+
+    cp site/config/db_config.yml.default site/config/db_config.yml
+
+Use your favourite editor on the file `site/config/db_config.yml`. Change the entries for `myusername`, `mypassword` and the dsn to match your configuration. To actually create the required tables on the database, use either the (empty) schema.sql file from `base/data/sql` or insert the provided sample data using `site/data/sql/example.sql.gz`.
+
+There are also some configuration settings you should change. Open `site/config/config.yml` and set the following:
+
+    domain_holder/name
+    domain_holder/email
+    developer/email
+
+To see what other options may be changed, have a look at `base/config/config.yml`.
+
+### Setting up
+
+To ensure the CMS has the correct permissions set up, use the following scripts (make sure your `$PWD` is the `my-site` folder):
+
+    base/scripts/create-folders.sh [<cache-owner (default `whoami`)> [<cache-group (default www)>]]
+    base/scripts/set-permissions.sh
+
+That `cache-group` needs to be a group that contains the user your PHP is running under.
+
+The latter script might complain about some non-existant folders that we don’t care about right now but that’s ok.
+
+You’re now ready to take a first look at the rapila CMS. Open your browser and go to `http://localhost/path/to/my-site/`.
+
+If you used the sample content, your should already see a working site. Click on `Translation missing: login` to log in using the credentials `admin`/`admin`.
+
+If you used the empty schema, you will be redirected to a login prompt. Enter any name/password combination you wish to create your administrator. Click the second-to-leftmost button in the menu bar to go to the pages administration and have rapila create a root page for you.
+
+To change your user data, click on the button left of the logout knob.
+
+## Installation with an empty site folder
+
+tbd.
+
+## Further steps
+
+tbd.
+
+## Troubleshooting
+
+tbd.
