@@ -57,8 +57,8 @@ To see what other options may be changed, have a look at `base/config/config.yml
 To ensure the CMS has the correct permissions set up, use the following scripts (make sure your `$PWD` is the `my-site` folder):
 
 ~~~.bash
-base/scripts/create-folders.sh [<cache-owner (default `whoami`)> [<cache-group (default www)>]]
-base/scripts/set-permissions.sh
+base/scripts/create-folders.sh
+base/scripts/set-permissions.sh [<cache-owner (default `whoami`)> [<cache-group (default www)>]]
 ~~~
 
 That `cache-group` needs to be a group that contains the user your PHP is running under.
