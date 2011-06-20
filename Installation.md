@@ -44,8 +44,9 @@ There are also some configuration settings you should change. Open `site/config/
 
 ~~~.yaml
 domain_holder:
-  name: 'example.com'
+  name: 'My Example Site'
   email: 'your-email@example.com'
+  domain: 'example.com'
 developer:
   email: 'webmaster@example.com'
 ~~~
