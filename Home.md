@@ -6,4 +6,4 @@
 
 ## Links
 
-* [rapila’s predecessor, Mini-CMS](http://mini-cms.ch/)
+* [rapila’s predecessor, Mini-CMS](http://mini-cms.ch/en)
