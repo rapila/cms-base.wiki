@@ -2,7 +2,8 @@
 
 * [[Installation]]
 * [[Tips]]
+* [API](http://rapila.github.com/api/)
 
 ## Links
 
-* [API (a bit outdated)](http://api.mini-cms.ch/)
+* [rapila’s predecessor, Mini-CMS](http://mini-cms.ch/)
