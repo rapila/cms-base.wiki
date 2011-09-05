@@ -18,7 +18,7 @@ If you use git to manage your projects, you may just remove the `origin` remote 
 git remote rm origin
 ~~~
 
-If you’re not that into git, just remove the `.git` folders from `my-site` and all its submodules. Note, however, that this will make upgrading your `base` folder (the CMS itself) a bit harder.
+If you’re not that into git, just remove the `.git` folders from `my-site` and all its submodules. Note, however, that this will make [[upgrading|Upgrading]] your `base` folder (the CMS itself) a bit harder.
 
 The base submodule of the cms-full distribution is not always updated to the latest base CMS. To do this, use:
 
