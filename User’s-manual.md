@@ -16,7 +16,7 @@ See the [[General Documentation]] first for installation help and troubleshootin
     2. [[Contents|Administration-Pages-Contents]]
   3. [[Documents|Administration-Documents]]
   4. [[Users|Administration-Users]]
-    1. [[Administration-Users-Rights]]
+    1. [[Rights|Administration-Users-Rights]]
 3. Advanced
   1. Non-Default Page-Types
     1. [[Login|Page-Type-Login]]
