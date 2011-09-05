@@ -8,7 +8,7 @@ See the [[General Documentation]] first for installation help and troubleshootin
         4. [[Lists|Construction-Templates-Lists]]
     2. [[Navigations|Construction-Navigations]]
     3. [[Configuration|Construction-Configuration]]
-    4. [[Templates|Construction-Templates]]
+    4. [[Including Resources|Construction-Resources]]
 2. [[Administration]]
     1. [[The Dashboard|Dashboard]]
     2. [[Pages|Administration-Pages]]
