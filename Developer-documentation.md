@@ -1,7 +1,7 @@
 See the [[General Documentation]] first for installation help and troubleshooting.
 
 1. The Basics
-    1. [[Folder Structure]]
+    1. [[Directory Structure]]
     2. [[Frontend Modules]]
     3. [[Widgets]]
         1. [[Dashboard Widgets]]
