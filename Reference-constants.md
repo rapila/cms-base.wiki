@@ -1,6 +1,6 @@
 ## Dirname Constants
 
-These constants should be used with [[ResourceFinder]] instead of folder names to prevent misspellings.
+These constants should be used with `[[ResourceFinder]]` instead of folder names to prevent misspellings.
 
 * `DIRNAME_DATA`
 * `DIRNAME_CLASSES`
