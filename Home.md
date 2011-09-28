@@ -6,6 +6,7 @@
 ## Developer
 
 * [[Developer Documentation]]
+* [[Contributor Documentation]]
 * [API](http://rapila.github.com/api/)
 
 ## User
