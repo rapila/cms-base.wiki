@@ -8,7 +8,7 @@ Each version has one of four statuses (which not only apply to the full `Major.M
 
 ### Current
 
-Meaning this is the newest version of which a release has been made. Only one `Major` version can be current but within each `Major` version there can be one current `Minor`, within each `Minor` one current `ReleaseNo`.
+Meaning this is the newest version of which a release has been made. Only one `Major` version can be current but within each `Major` version there can be one current `Minor`, within each `Minor` one current `ReleaseNo`. Note, however, that there does not _have_ to be a current version: all versions in a Minor release may be **Unsupported**.
 
 ### Unreleased
 
