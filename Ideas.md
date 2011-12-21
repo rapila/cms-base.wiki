@@ -2,4 +2,4 @@
 
 ## 1.1
 
-* [[Ideas-PageConfigurationRedesign]]
+* [Page configuration redesign](Ideas-PageConfigurationRedesign)
