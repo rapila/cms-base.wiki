@@ -2,6 +2,7 @@
 
 * [[General Documentation]]
 * [[Tips]]
+* [[Ideas]]
 
 ## Developer
 
