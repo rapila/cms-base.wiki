@@ -4,6 +4,7 @@ See the [[General Documentation]] first for installation help and troubleshootin
     1. [[Directory Structure]]
     2. [[Frontend Modules]]
     3. [[Widgets]]
+        2. [[Widget Create Cycle]]
         1. [[Dashboard Widgets]]
 2. Reference
     1. [[Constants|Reference-Constants]]
