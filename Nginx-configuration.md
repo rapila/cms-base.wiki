@@ -2,9 +2,8 @@ Configuring nginx to serve Rapila sites is quite straightforward:
 
 ```
 server {
-        listen       80 default_server;
-
-        root   /var/server/www/;
+        listen your-port your-server-name;
+        root   /path/to/your/rapila/installation;
 
         location ~ \.php$ {
                 # Your PHP-FMP or php-fcgi proxy config here
