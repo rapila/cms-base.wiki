@@ -10,7 +10,7 @@ cd my-site
 git submodule update --init --recursive
 ~~~
 
-Make sure `my-site` is somehow accessible on a PHP-enabled web server (a `.htaccess` file is included for Apache; you will need to configure the necessary rewrites yourself for other servers) for testing.
+Make sure `my-site` is somehow accessible on a PHP-enabled web server (a `.htaccess` file is included for Apache; you will need to configure the necessary rewrites yourself for other servers, see [[Nginx Configuration]]) for testing.
 
 If you use git to manage your projects, you may just remove the `origin` remote and use `my-site` as your new repo:
 
