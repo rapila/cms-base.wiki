@@ -24,5 +24,5 @@
 
  -  Intermediate callback is called as `Widget.create`’s intermediate callback
      -  Assigns `widget._element` (as the parsed Node from `instanceInformation.content`)
-     -  Fires `element_set`
+     -  Fires `element_set`, passing the element
      -  Finish callback is called as `Widget.create`’s `prepared` handler
