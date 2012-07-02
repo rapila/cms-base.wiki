@@ -1,6 +1,6 @@
 ## General
 
-* [[Installation, Upgrade and Troubleshooting]]
+* [[General Documentation]]
 * [[Tips]]
 * [[Ideas]]
 
