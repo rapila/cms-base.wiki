@@ -10,7 +10,7 @@ There is also a branch for the current minor version of each major version. Chan
 
 ## Future Version Branches
 
-Backwards-incompatible API changes always have to come in a new major version. If the next version to be released happens to be a minor version (and this has already been designated), a branch should be introduced for the development of the next major version.
+Only major version jumps may introduce Backwards-incompatible API changes. If the next version to be released happens to be a minor version (and has already been designated as such), a branch should be introduced for the development of the next major version. As soon as the next minor version is released and branched-off, the major-version branch will be merged back into the `master` branch and deleted.
 
 ## Naming
 
