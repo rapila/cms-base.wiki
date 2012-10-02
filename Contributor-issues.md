@@ -38,13 +38,13 @@ The following issue levels exist. Each issue must be assigned a level before a f
 - **Fix for**: Unreleased Minor, Unreleased Major.
 - **Example**: New table, new column.
 
-### Refactoring
+### Light Refactoring
 
 - **Types of bugs**: Non-user-visible changes that make living with the code easier.
 - **Fix for**: Unreleased Minor, Unreleased Major.
 - **Example**: Backwards-compatible addition of a fluent API to an existing class.
 
-### Heavy
+### Heavy Refactoring
 
 - **Types of bugs**: Major changes in the user-visible (or developer-visible) parts of Rapila.
 - **Fix for**: Unreleased Major.
