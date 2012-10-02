@@ -42,10 +42,11 @@ The following issue levels exist. Each issue must be assigned a level before a f
 
 - **Types of bugs**: Non-user-visible changes that make living with the code easier.
 - **Fix for**: Unreleased Minor, Unreleased Major.
-- **Example**: (Backwards-compatible addition of a fluent API to an existing class.
+- **Example**: Backwards-compatible addition of a fluent API to an existing class.
 
 ### Heavy
 
-- **Types of bugs**: Major changes in the user-visible parts of Rapila.
+- **Types of bugs**: Major changes in the user-visible (or developer-visible) parts of Rapila.
 - **Fix for**: Unreleased Major.
 - **Example**: New admin interface.
+- Note: Backwards-incompatible API changes always have to be set to the heavy level.
