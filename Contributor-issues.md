@@ -14,7 +14,7 @@ The following issue levels exist. Each issue must be assigned a level before a f
 - **Fix for**: all supported and current affected versions.
 - **Example**: Admin provides a way to create pages w/o page string and then breaks when displaying UI which would make the page impossible to delete.
 
-### Quick
+### Low Impact
 
 - **Types of bugs**: Very light fixes (no schema changes, no new/changed behvaiour, no unit tests have to change).
 - **Fix for**: all current affected versions.
