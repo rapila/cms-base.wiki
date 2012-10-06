@@ -14,6 +14,6 @@ Only major version jumps may introduce Backwards-incompatible API changes. If th
 
 ## Naming
 
-The Release branches always follow the pattern `release-major.minor`, e.g. `1.0`, `1.1`, `2.0`.
+The Release branches always follow the pattern `release-major.minor`, e.g. `release-1.0`, `release-1.1`, `release-2.0`.
 
-Release tags are named after the complete version number including ReleaseNo, e.g. `1.0.0`, `1.0.1`, `1.1.1`, without any prefix or suffix.
+Release tags are named after the complete version number including ReleaseNo, e.g. `1.0.0`, `1.0.1rc1`, `1.1.1`, without any prefix or suffix.
