@@ -28,7 +28,7 @@ git checkout master
 cd ..
 ~~~
 
-Instead of the unstable `master` branch, you may also use the name of another branch or tag (like `1.0-dev` or `release-1.0`).
+Instead of the unstable `master` branch, you may also use the name of another branch (like `1.0.0`) or tag (like `release-1.0`).
 
 ### Configuring to your needs
 
