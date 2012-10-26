@@ -85,9 +85,11 @@ To change your user data, click on the button left of the logout knob.
 
 tbd.
 
-## Further steps
+## Deployment
 
-tbd.
+The deployment process is actually quite similar to the development installation. The environment variable `RAPILA_ENVIRONMENT` controls whether settings should be optimized for development, deployment, staging/testing, etc. It defaults to `auto` if unset, which resolves to `production` in most cases (for further details on how this is resolved, check out [ErrorHandler.php](https://github.com/rapila/cms-base/blob/1.0.0/lib/classes/ErrorHandler.php#L56)). For production environments, it is still recommended to set the environment explicitly, if only for the slight performance benefit. When using mod_php in Apache, use the `SetEnv` directive as demonstrated by the included sample `.htaccess` file. If you’re using php via CGI, modify your CGI php-wrapper script to contain the line `export RAPILA_ENVIRONMENT=production`.
+
+Most likely, you’ll have a different database configuration in your production environment. Since all rapil config files can be overridden on a per-environment basis, this is trivial to set up: create a new folder `site/config/production` (if it doesn’t already exist) and throw your production-specific `db_config.yml` file in there.
 
 ## Troubleshooting
 
