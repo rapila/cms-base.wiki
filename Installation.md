@@ -23,7 +23,7 @@ git remote rm origin
 
 If you’re not that into git, just remove the `.git` folders from `my-site` and all its submodules. Note, however, that this will make [[upgrading|Upgrading]] your `base` folder (the CMS itself) a bit harder.
 
-Note: If (**and only if**) you checked out the master branch of the cms-full distribution, its base submodule might not always be at the latest base CMS version. To correct this, use:
+Note: If **(and only if)** you checked out the master branch of the cms-full distribution, its base submodule might not always be at the latest base CMS version. To correct this, use:
 
 ~~~.bash
 cd base
