@@ -7,8 +7,11 @@ Your best bet at installing rapila is to clone the cms-full repository:
 ~~~.bash
 git clone git://github.com/rapila/cms-full.git my-site
 cd my-site
+git checkout 1.0.0
 git submodule update --init --recursive
 ~~~
+
+Instead of the release `1.0.0` tag, you might also checkout other versions or the unstable master branch. Note, however, that unstable versions of `cms-base` might not always have a corresponding version of the `cms-full` distribution, so you might need to run the `migrate-model.sh` script manually and do some other manual changes. Your safest bet is therefore to checkout a stable cms-full distribution and with it a stable release of the base cms (all release tags in cms-base should be mirrored in cms-full), which will give you an up-to-date sample `config.yml` file and `example.sql` dump.
 
 Make sure `my-site` is somehow accessible on a PHP-enabled web server (a `.htaccess` file is included for Apache; you will need to configure the necessary rewrites yourself for other servers, see [[Nginx Configuration]]) for testing.
 
@@ -20,7 +23,7 @@ git remote rm origin
 
 If you’re not that into git, just remove the `.git` folders from `my-site` and all its submodules. Note, however, that this will make [[upgrading|Upgrading]] your `base` folder (the CMS itself) a bit harder.
 
-The base submodule of the cms-full distribution is not always updated to the latest base CMS. To do this, use:
+If you checked out the master branch of the cms-full distribution, its base submodule might not always be at the latest base CMS version. To do this, use:
 
 ~~~.bash
 cd base
