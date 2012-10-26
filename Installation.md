@@ -37,8 +37,6 @@ Instead of the unstable `master` branch, you may also use the name of another br
 
 ### 2. Configuring to your needs
 
-Make sure `my-site` is somehow accessible on a PHP-enabled web server (a `.htaccess` file is included for Apache; you will need to configure the necessary rewrites yourself for other servers, see [[Nginx Configuration]]) for testing.
-
 Note that the cms-full distribution comes with a sample site folder. Also, most configuration options are set to a sensible default. All settings are stored in YAML files inside the `config` directory in either the `base`, `site` or one of the plugin folders (for more information on the directory structure, see [[Directory Structure]]). To begin, create a new MySQL user and database (other RDBMS are supported in theory, but remain largely untested; for more information, see [[Other Databases]]). Then, configure your database settings:
 
 ~~~.bash
@@ -61,6 +59,8 @@ developer:
 To see what other options may be changed, have a look at `base/config/config.yml`.
 
 ### 3. Setting up
+
+Make sure `my-site` is somehow accessible on a PHP-enabled web server (a `.htaccess` file is included for Apache; you will need to configure the necessary rewrites yourself for other servers, see [[Nginx Configuration]]) for testing.
 
 To ensure the CMS has the correct permissions set up, use the following scripts (make sure your `$PWD` is the `my-site` folder):
 
