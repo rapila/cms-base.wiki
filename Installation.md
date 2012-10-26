@@ -1,8 +1,8 @@
 ## Simple installation
 
-### Getting a copy
+### 1. Getting a copy
 
-### Step 1: Cloning
+### 1.1 Step 1: Cloning
 
 Your best bet at installing rapila is to clone the cms-full repository:
 
@@ -15,7 +15,7 @@ git submodule update --init --recursive
 
 Instead of the release `1.0.0` tag, you might also checkout other versions or the unstable master branch. Note, however, that unstable versions of `cms-base` might not always have a corresponding version of the `cms-full` distribution, so you might need to run the `migrate-model.sh` script manually and do some other manual changes. Your safest bet is therefore to checkout a stable cms-full distribution and with it a stable release of the base cms (all release tags in cms-base should be mirrored in cms-full), which will give you an up-to-date sample `config.yml` file and `example.sql` dump.
 
-#### Step 2: Cleanup
+#### 1.2 Step 2: Cleanup
 
 Make sure `my-site` is somehow accessible on a PHP-enabled web server (a `.htaccess` file is included for Apache; you will need to configure the necessary rewrites yourself for other servers, see [[Nginx Configuration]]) for testing.
 
@@ -37,7 +37,7 @@ cd ..
 
 Instead of the unstable `master` branch, you may also use the name of another branch (like `1.0.0`) or tag (like `release-1.0`).
 
-### Configuring to your needs
+### 2. Configuring to your needs
 
 Note that the cms-full distribution comes with a sample site folder. Also, most configuration options are set to a sensible default. All settings are stored in YAML files inside the `config` directory in either the `base`, `site` or one of the plugin folders (for more information on the directory structure, see [[Directory Structure]]). To begin, create a new MySQL user and database (other RDBMS are supported in theory, but remain largely untested; for more information, see [[Other Databases]]). Then, configure your database settings:
 
@@ -60,7 +60,7 @@ developer:
 
 To see what other options may be changed, have a look at `base/config/config.yml`.
 
-### Setting up
+### 3. Setting up
 
 To ensure the CMS has the correct permissions set up, use the following scripts (make sure your `$PWD` is the `my-site` folder):
 
