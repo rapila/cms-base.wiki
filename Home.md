@@ -17,3 +17,4 @@
 ## Links
 
 * [rapila’s predecessor, Mini-CMS](http://mini-cms.ch/en)
+* [[The Pond]]: Where the future roadmap of rapila is sketched out
