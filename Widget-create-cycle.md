@@ -1,6 +1,6 @@
 ## Process Widget.create
 
- -  Takes 2 callbacks, intermediate and finish. When passing only one, it’s the finish callback.
+ -  Takes 2 callbacks: intermediate and finish. When passing only one, it’s the finish callback.
  -  Loads `WidgetInfo`
  -  Created instance
  -  Calls intermediate callback
@@ -8,6 +8,20 @@
  -  Calls finish callback
  -  Calls `widget.prepare`
  -  Fires `prepared` on the widget
+
+## Process Widget.createOnce (as of rapila 1.1)
+
+ - Takes 3 callbacks: apply, finish and intermediate
+ - Takes a context which can be an object or an array of `[object, string]`
+   - If none is given, the widget instance is stored in `<WidgetPrototype>.__createOnceInstance`.
+   - Otherwise it is stored in the property context[1] of the object context[0].
+   - `context` is set to `[object, '__createOnceInstance']` if it’s an object
+ - If an instance exists
+   - The apply callback is executed with the instance passed as the only argument.
+ - Otherwise
+   - Widget.create is called with the given intermediate and finish callbacks.
+   - The instance is stored in the location indicated by `context` only after the finish callback is executed.
+   - The apply callback is executed
 
 ## Process $(…).prepareWidget
 
